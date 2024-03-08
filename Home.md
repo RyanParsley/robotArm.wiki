@@ -12,7 +12,7 @@ Learning about rusty plastic robots in public.
 - [Peripheral Trait](https://docs.embassy.dev/embassy-rp/git/rp2040/trait.Peripheral.html)
 - [EEZYbotARM](http://www.eezyrobots.it/eba_mk1.html)
 - [What is PIO](https://www.raspberrypi.com/news/what-is-pio/)
-- [What is Programmable I/O on Raspberry Pi Pico?](https://hackspace.raspberrypi.com/articles/what-is-programmable-i-o-on-raspberry-pi-pico).
+- [What is Programmable I/O on Raspberry Pi Pico? (hackspace)](https://hackspace.raspberrypi.com/articles/what-is-programmable-i-o-on-raspberry-pi-pico).
 
 ## Things to Research
 This is a big wad of stuff I don't understand:
