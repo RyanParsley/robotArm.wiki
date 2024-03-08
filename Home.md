@@ -21,6 +21,7 @@ bind_interrupts!(struct Irqs {
     ADC_IRQ_FIFO => InterruptHandler;
 });
 ```
+### What is that `bind_interrupts` macro about?
 > This defines the right interrupt handlers, and creates a unit struct (like `struct Irqs;`)
 > and implements the right [`Binding`]s for it. You can pass this struct to drivers to
 > prove at compile-time that the right interrupts have been bound.
