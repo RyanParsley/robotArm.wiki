@@ -1,5 +1,12 @@
 Learning about rusty plastic robots in public.
 
+## Next Actions
+- learn how to drive a servo with embassy
+- I'll use PWM, but will I use it directly or is there a lib/crate/utility to simplify the process?
+- learn how to serve up a web interface on the pico w
+- learn more about OTA firmware updates
+- write code to move a servo based on the potentiometer values
+
 ## Resources
 The potentiometer code was derived from [this example code](https://github.com/embassy-rs/embassy/blob/main/examples/rp/src/bin/adc.rs).
 
