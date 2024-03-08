@@ -20,4 +20,8 @@ bind_interrupts!(struct Irqs {
 });
 ```
 ### What is Irqs?
+The [struct](https://docs.embassy.dev/embassy-rp/git/rp2040/pio/struct.Irq.html) says: 
+>Type representing a PIO interrupt
+[PIO](https://www.raspberrypi.com/news/what-is-pio/) is a standardized way to communicate with tech that doesn't support protocols such as SPI and I2C. It's a more formalized and performant means of [bit banging](https://en.wikipedia.org/wiki/Bit_banging).
+
 ### What purpose does `bind_interrupts` serve?
