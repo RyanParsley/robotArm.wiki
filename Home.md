@@ -8,8 +8,8 @@ Learning about rusty plastic robots in public.
 - write code to move a servo based on the potentiometer values
 
 ## Resources
-- [ADC example code](https://github.com/embassy-rs/embassy/blob/main/examples/rp/src/bin/adc.rs).
-- [Peripheral Trait](https://docs.embassy.dev/embassy-rp/git/rp2040/trait.Peripheral.html)
+- [ADC example code (embassy source)](https://github.com/embassy-rs/embassy/blob/main/examples/rp/src/bin/adc.rs).
+- [Peripheral Trait (embassy docs)](https://docs.embassy.dev/embassy-rp/git/rp2040/trait.Peripheral.html)
 - [EEZYbotARM](http://www.eezyrobots.it/eba_mk1.html)
 - [What is PIO (raspberrypi.com)](https://www.raspberrypi.com/news/what-is-pio/)
 - [What is Programmable I/O on Raspberry Pi Pico? (hackspace)](https://hackspace.raspberrypi.com/articles/what-is-programmable-i-o-on-raspberry-pi-pico).
